@@ -1,6 +1,6 @@
 # Nikoo
 
-A few experiments and ideas · 一些尝试和想法
+something.
 
 ![A Sky to Fly cover, Kennedy Town sound map photo, and Unmute interface / 鸟撞展览封面、坚尼地城声音地图配图和课堂同传界面](assets/selected-work.jpg)
 
